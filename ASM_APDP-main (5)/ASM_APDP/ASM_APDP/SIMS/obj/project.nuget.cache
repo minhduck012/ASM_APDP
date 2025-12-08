@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "GkfvBH1owpg=",
+  "dgSpecHash": "Flz600pMKCU=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Legion\\Downloads\\ASM_APDP (1)\\ASM_APDP\\SIMS\\SIMS.csproj",
+  "projectFilePath": "C:\\Users\\Legion\\Downloads\\ASM_APDP-main (5) (3)\\ASM_APDP-main (5)\\ASM_APDP\\ASM_APDP\\SIMS\\SIMS.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Legion\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\Legion\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

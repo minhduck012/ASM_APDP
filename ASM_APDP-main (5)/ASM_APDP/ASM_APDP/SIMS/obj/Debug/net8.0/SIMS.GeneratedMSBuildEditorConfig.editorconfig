@@ -17,173 +17,173 @@ build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = SIMS
 build_property.RootNamespace = SIMS
-build_property.ProjectDir = C:\Users\Legion\Downloads\ASM_APDP (1)\ASM_APDP\SIMS\
+build_property.ProjectDir = C:\Users\Legion\Downloads\ASM_APDP-main (5) (3)\ASM_APDP-main (5)\ASM_APDP\ASM_APDP\SIMS\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 8.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\Legion\Downloads\ASM_APDP (1)\ASM_APDP\SIMS
+build_property.MSBuildProjectDirectory = C:\Users\Legion\Downloads\ASM_APDP-main (5) (3)\ASM_APDP-main (5)\ASM_APDP\ASM_APDP\SIMS
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 8.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Accounts/Create.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Accounts/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudHNcQ3JlYXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Accounts/Delete.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Accounts/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudHNcRGVsZXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Accounts/Edit.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Accounts/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudHNcRWRpdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Accounts/ManageTeachers.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Accounts/ManageTeachers.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudHNcTWFuYWdlVGVhY2hlcnMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Accounts/ManageUsers.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Accounts/ManageUsers.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudHNcTWFuYWdlVXNlcnMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Attendance/Index.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Attendance/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXR0ZW5kYW5jZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Attendance/Take.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Attendance/Take.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXR0ZW5kYW5jZVxUYWtlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Auth/AccessDenied.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Auth/AccessDenied.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXV0aFxBY2Nlc3NEZW5pZWQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/ClassAssignments/Create.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/ClassAssignments/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xhc3NBc3NpZ25tZW50c1xDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/ClassAssignments/Delele.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/ClassAssignments/Delele.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xhc3NBc3NpZ25tZW50c1xEZWxlbGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/ClassAssignments/Details.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/ClassAssignments/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xhc3NBc3NpZ25tZW50c1xEZXRhaWxzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/ClassAssignments/Edit.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/ClassAssignments/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xhc3NBc3NpZ25tZW50c1xFZGl0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/ClassAssignments/Index.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/ClassAssignments/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xhc3NBc3NpZ25tZW50c1xJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/ClassAssignments/Manage.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/ClassAssignments/Manage.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xhc3NBc3NpZ25tZW50c1xNYW5hZ2UuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Class/Create.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Class/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xhc3NcQ3JlYXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Class/Delete.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Class/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xhc3NcRGVsZXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Class/Details.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Class/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xhc3NcRGV0YWlscy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Class/Edit.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Class/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xhc3NcRWRpdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Class/Index.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Class/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xhc3NcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Course/Create.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Course/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXENyZWF0ZS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Course/Delete.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Course/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXERlbGV0ZS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Course/Edit.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Course/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXEVkaXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Course/Index.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Course/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXEluZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Dashboard/Index.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Dashboard/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkXEluZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Home/Index.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Login/Index.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Login/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Shared/Error.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Shared/Partials/_Footer.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Shared/Partials/_Footer.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXFBhcnRpYWxzXF9Gb290ZXIuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Shared/Partials/_Navbar.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Shared/Partials/_Navbar.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXFBhcnRpYWxzXF9OYXZiYXIuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Shared/Partials/_Sidebar.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Shared/Partials/_Sidebar.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXFBhcnRpYWxzXF9TaWRlYmFyLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Shared/_MainLayout.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Shared/_MainLayout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9NYWluTGF5b3V0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Shared/_ValidationScriptsPartial.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Student/AttendanceReport.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Student/AttendanceReport.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxBdHRlbmRhbmNlUmVwb3J0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Student/Index.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Student/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Student/Schedule.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Student/Schedule.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxTY2hlZHVsZS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Teacher/Index.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Teacher/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGVhY2hlclxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Teacher/Schedule.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Teacher/Schedule.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGVhY2hlclxTY2hlZHVsZS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/_ViewImports.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/_ViewStart.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Legion/Downloads/ASM_APDP (1)/ASM_APDP/SIMS/Views/Shared/_Layout.cshtml]
+[C:/Users/Legion/Downloads/ASM_APDP-main (5) (3)/ASM_APDP-main (5)/ASM_APDP/ASM_APDP/SIMS/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-nzfotznohn

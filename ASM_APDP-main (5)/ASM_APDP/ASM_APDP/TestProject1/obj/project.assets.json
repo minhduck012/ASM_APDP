@@ -9147,11 +9147,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Legion\\Downloads\\ASM_APDP (1)\\ASM_APDP\\TestProject1\\TestProject1.csproj",
+      "projectUniqueName": "C:\\Users\\Legion\\Downloads\\ASM_APDP-main (5) (3)\\ASM_APDP-main (5)\\ASM_APDP\\ASM_APDP\\TestProject1\\TestProject1.csproj",
       "projectName": "TestProject1",
-      "projectPath": "C:\\Users\\Legion\\Downloads\\ASM_APDP (1)\\ASM_APDP\\TestProject1\\TestProject1.csproj",
+      "projectPath": "C:\\Users\\Legion\\Downloads\\ASM_APDP-main (5) (3)\\ASM_APDP-main (5)\\ASM_APDP\\ASM_APDP\\TestProject1\\TestProject1.csproj",
       "packagesPath": "C:\\Users\\Legion\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Legion\\Downloads\\ASM_APDP (1)\\ASM_APDP\\TestProject1\\obj\\",
+      "outputPath": "C:\\Users\\Legion\\Downloads\\ASM_APDP-main (5) (3)\\ASM_APDP-main (5)\\ASM_APDP\\ASM_APDP\\TestProject1\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -9172,8 +9172,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\Legion\\Downloads\\ASM_APDP (1)\\ASM_APDP\\SIMS\\SIMS.csproj": {
-              "projectPath": "C:\\Users\\Legion\\Downloads\\ASM_APDP (1)\\ASM_APDP\\SIMS\\SIMS.csproj"
+            "C:\\Users\\Legion\\Downloads\\ASM_APDP-main (5) (3)\\ASM_APDP-main (5)\\ASM_APDP\\ASM_APDP\\SIMS\\SIMS.csproj": {
+              "projectPath": "C:\\Users\\Legion\\Downloads\\ASM_APDP-main (5) (3)\\ASM_APDP-main (5)\\ASM_APDP\\ASM_APDP\\SIMS\\SIMS.csproj"
             }
           }
         }
